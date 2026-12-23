@@ -10,7 +10,7 @@ I build logging pipelines and SIEM integrations, test detections with red teams 
 
 | Start here | What you can explore |
 | --- | --- |
-| [**TRADECRAFT — Interactive demo**](https://skyw3lker.github.io/#tradecraft) | I built a Node.js and Express workbench for MSSP analysts. Explore missing logs, disabled rules and inventory mismatches across three fictional clients. |
+| [**SOC Atlas — Interactive demo**](https://skyw3lker.github.io/soc-atlas/) | I built a Node.js and Express workbench for MSSP analysts. Explore missing logs, disabled rules and inventory mismatches across three fictional clients. |
 | [Engineering case studies](https://skyw3lker.github.io/#projects) | How I onboard unsupported logs and investigate missing detections. |
 | [Interactive SOC walkthrough](https://skyw3lker.github.io/#practice) | Follow an event through collection, rule validation, incident response and analyst handover. |
 | [Python sign-in lab](https://github.com/Skyw3lker/skyw3lker.github.io/tree/main/lab) | Run a correlation rule against [eight synthetic events](lab/sample.log) and check the results with seven regression tests. |
