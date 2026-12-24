@@ -8,9 +8,9 @@ I build logging pipelines and SIEM integrations, test detections with red teams 
 
 ## Explore my work
 
-### SOC Atlas · Detection assurance
+### SOC Atlas · Multi-SIEM operations
 
-I built SOC Atlas to help MSSP analysts check whether their detection rules are getting the data they need. Explore six fictional customers in the demo, or follow a Windows log outage from a MITRE ATT&CK coverage gap to the rule that still needs work after collection resumes.
+I built SOC Atlas to help MSSP analysts trace a missing log feed to the assets and detections it affects. Explore eight simulated environments across IBM QRadar, Microsoft Sentinel, Elastic and Splunk ES. The case study follows Client 02 as I reroute Entra sign-ins to Elastic, preserve the original incident evidence and identify detections that need retesting.
 
 **[Interactive demo ↗](https://skyw3lker.github.io/soc-atlas/)** &nbsp; · &nbsp; **[Read the case study (PDF, 8 pages)](https://skyw3lker.github.io/soc-atlas/SOC-Atlas-Detection-Assurance.pdf)**
 
