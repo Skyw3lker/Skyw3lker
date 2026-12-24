@@ -8,9 +8,16 @@ I build logging pipelines and SIEM integrations, test detections with red teams 
 
 ## Explore my work
 
+### SOC Atlas · Detection assurance
+
+I built SOC Atlas to help MSSP analysts check whether their detection rules are getting the data they need. Explore six fictional customers in the demo, or follow a Windows log outage from a MITRE ATT&CK coverage gap to the rule that still needs work after collection resumes.
+
+**[Interactive demo ↗](https://skyw3lker.github.io/soc-atlas/)** &nbsp; · &nbsp; **[Read the case study (PDF, 8 pages)](https://skyw3lker.github.io/soc-atlas/SOC-Atlas-Detection-Assurance.pdf)**
+
+The local workbench uses Node.js and Express. The public demo and case study use synthetic data.
+
 | Start here | What you can explore |
 | --- | --- |
-| [**SOC Atlas — Interactive demo**](https://skyw3lker.github.io/soc-atlas/) | I built a Node.js and Express workbench for MSSP analysts. Explore missing logs, disabled rules and inventory mismatches across three fictional clients. |
 | [Engineering case studies](https://skyw3lker.github.io/#projects) | How I onboard unsupported logs and investigate missing detections. |
 | [Interactive SOC walkthrough](https://skyw3lker.github.io/#practice) | Follow an event through collection, rule validation, incident response and analyst handover. |
 | [Python sign-in lab](https://github.com/Skyw3lker/skyw3lker.github.io/tree/main/lab) | Run a correlation rule against [eight synthetic events](lab/sample.log) and check the results with seven regression tests. |
