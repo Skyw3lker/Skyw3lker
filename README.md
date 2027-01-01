@@ -1,48 +1,38 @@
 # Mamdouh Ahmad
 
-**Senior SOC Engineer · Dubai, UAE**
+**Senior SOC Engineer · Dubai, UAE**<br>
+Detection engineering · SIEM architecture · Incident response
 
-[**Explore my portfolio ↗**](https://skyw3lker.github.io/) · [LinkedIn](https://www.linkedin.com/in/skyw3lker/) · [Download CV](https://skyw3lker.github.io/Mamdouh-Ahmad-CV.pdf)
+[**Portfolio**](https://skyw3lker.github.io/) · [Experience](https://skyw3lker.github.io/#experience) · [Download CV](https://skyw3lker.github.io/Mamdouh-Ahmad-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/skyw3lker/)
 
-I build logging pipelines and SIEM integrations, test detections with red teams and lead incident response for enterprise and managed security teams. My background in network security helps me connect endpoint activity with what actually crossed the network.
+**When an alert doesn’t fire, I find out why.** I trace the event from the source to the rule, build parsers for unsupported logs and test detections with red teams in IBM QRadar and Microsoft Sentinel.
 
-## Explore my work
+As a Senior Security Engineer at Obrela, I lead incident response with customers and mentor SOC analysts. My background in network security helps me check what an endpoint reports against what crossed the network.
 
-### SOC Atlas · Multi-SIEM operations
+## SOC Atlas · Multi-SIEM detection assurance
 
-I built SOC Atlas to help MSSP analysts trace a missing log feed to the assets and detections it affects. Explore eight simulated environments across IBM QRadar, Microsoft Sentinel, Elastic and Splunk ES. The case study follows Client 02 as I reroute Entra sign-ins to Elastic, preserve the original incident evidence and identify detections that need retesting.
+**[Launch the interactive demo](https://skyw3lker.github.io/soc-atlas/)** · **[Read the case study (PDF, 8 pages)](https://skyw3lker.github.io/soc-atlas/SOC-Atlas-Detection-Assurance.pdf)**
 
-**[Interactive demo ↗](https://skyw3lker.github.io/soc-atlas/)** &nbsp; · &nbsp; **[Read the case study (PDF, 8 pages)](https://skyw3lker.github.io/soc-atlas/SOC-Atlas-Detection-Assurance.pdf)**
+When a log feed goes quiet, which customers lose coverage? I built SOC Atlas to help managed security teams trace each feed to the detection rules that depend on it.
 
-The local workbench uses Node.js and Express. The public demo and case study use synthetic data.
+In the case study, a team moves sign-in logs from Microsoft Sentinel to Elastic. **All six feeds are reporting again, but three sign-in rules still need testing.** See how the team preserves the original incident evidence and verifies MITRE ATT&CK coverage on the new platform.
 
-| Start here | What you can explore |
+The Node.js and Express application uses read-only integrations. The public demo uses synthetic data across six fictional clients, eight environments and four SIEMs. It connects to no live systems.
+
+## Explore my engineering work
+
+- **[Detection lab](https://skyw3lker.github.io/#lab)** · Change how a rule counts failed sign-ins and see when it fires. [Run the Python version and seven tests](https://github.com/Skyw3lker/skyw3lker.github.io/tree/main/lab).
+- **[Parser and purple team exercises](https://skyw3lker.github.io/#cases)** · Compare two parsers on the same event, then investigate why an expected alert went missing.
+- **[Technical leadership](https://skyw3lker.github.io/#leadership)** · How I prioritize coverage gaps, coordinate containment and coach analysts through escalation decisions.
+- **[Engineering notes](https://skyw3lker.github.io/#notes)** · Use my log onboarding checklist and field notes on event timing, silent sources and rule validation.
+
+## Technical toolkit
+
+| Discipline | Platforms and methods |
 | --- | --- |
-| [Engineering case studies](https://skyw3lker.github.io/#projects) | How I onboard unsupported logs and investigate missing detections. |
-| [Interactive SOC walkthrough](https://skyw3lker.github.io/#practice) | Follow an event through collection, rule validation, incident response and analyst handover. |
-| [Python sign-in lab](https://github.com/Skyw3lker/skyw3lker.github.io/tree/main/lab) | Run a correlation rule against [eight synthetic events](lab/sample.log) and check the results with seven regression tests. |
-| [Field notes](https://skyw3lker.github.io/#notes) | Practical checks for silent sources, incident timelines, automation and firewall changes. |
+| SIEM and detection | IBM QRadar, Microsoft Sentinel, custom parsers, correlation rules, MITRE ATT&CK |
+| Endpoint investigation | CrowdStrike Falcon, Microsoft Defender XDR |
+| Automation | Python, Bash, PowerShell, SOAR playbooks |
+| Network security | FortiGate, FortiAnalyzer, Palo Alto Networks, Prisma |
 
-## Tools I work with
-
-- **SIEM and detection** · IBM QRadar, Microsoft Sentinel, custom parsers and MITRE ATT&CK
-- **Endpoint investigations** · CrowdStrike Falcon and Microsoft Defender XDR
-- **Automation** · Python, Bash, PowerShell and SOAR playbooks
-- **Network security** · FortiGate, FortiAnalyzer, Palo Alto Networks and Prisma
-
-My public lab uses fictional data. The professional case studies describe engineering methods without customer logs or internal configurations.
-
-<!--
-**Skyw3lker/Skyw3lker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[**View expertise and certifications**](https://skyw3lker.github.io/#expertise) · [**Get in touch**](https://skyw3lker.github.io/#contact) · Dubai, UAE · Arabic and English
