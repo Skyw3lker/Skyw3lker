@@ -3,7 +3,9 @@
 **Senior SOC Engineer · Dubai, UAE**<br>
 Detection engineering · SIEM architecture · Digital forensics and incident response (DFIR)
 
-[**Portfolio**](https://skyw3lker.github.io/) · [Experience](https://skyw3lker.github.io/#experience) · [Download CV](https://skyw3lker.github.io/Mamdouh-Ahmad-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/skyw3lker/)
+[**Portfolio**](https://skyw3lker.github.io/) · [Experience](https://skyw3lker.github.io/#experience) · [LinkedIn](https://www.linkedin.com/in/skyw3lker/)
+
+[**Recruiter CV** (2 pages, PDF)](https://skyw3lker.github.io/Mamdouh-Ahmad-CV.pdf) · [**Technical CV** (3 pages, PDF)](https://skyw3lker.github.io/Mamdouh-Ahmad-Technical-CV.pdf)
 
 **When an alert doesn’t fire, I find out why.** I trace the event from the source to the rule, build parsers for unsupported logs and test detections with red teams in IBM QRadar and Microsoft Sentinel.
 
@@ -13,14 +15,15 @@ I lead incident response with customers and mentor SOC analysts. During an inves
 
 **[Launch the interactive demo](https://skyw3lker.github.io/soc-atlas/)** · **[Read the case study (PDF, 8 pages)](https://skyw3lker.github.io/soc-atlas/SOC-Atlas-Detection-Assurance.pdf)**
 
-When a log feed goes quiet, which customers lose coverage? I built SOC Atlas to help managed security teams trace each feed to the detection rules that depend on it.
+I built SOC Atlas to help managed security teams identify which customers and detection rules lose coverage when a log feed goes quiet.
 
-In the case study, a team moves sign-in logs from Microsoft Sentinel to Elastic. **All six feeds are reporting again, but three sign-in rules still need testing.** See how the team preserves the original incident evidence and verifies MITRE ATT&CK coverage on the new platform.
+The case study follows a move from Microsoft Sentinel to Elastic. **All six feeds are reporting again, but three sign-in rules still need testing.**
 
-The Node.js and Express application uses read-only integrations. The public demo uses synthetic data across six fictional clients, eight environments and four SIEMs. It connects to no live systems.
+The Node.js and Express application uses read-only integrations. The demo simulates six clients, eight environments and four SIEMs using synthetic data.
 
 ## Explore my engineering work
 
+- **[Interactive log source onboarding](https://skyw3lker.github.io/#onboarding)** · Follow a sign-in from collection to alert. Check filtering, delivery delays and parser performance under load, then test what the analyst sees.
 - **[Detection lab](https://skyw3lker.github.io/#lab)** · Change how a rule counts failed sign-ins and see when it fires. [Run the Python version and seven tests](https://github.com/Skyw3lker/skyw3lker.github.io/tree/main/lab).
 - **[Parser and purple team exercises](https://skyw3lker.github.io/#cases)** · Compare two parsers on the same event, then investigate why an expected alert went missing.
 - **[Incident response and DFIR](https://skyw3lker.github.io/#dfir)** · How I distinguish confirmed activity from possible exposure before recommending isolation.
