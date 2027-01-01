@@ -7,7 +7,7 @@ Detection engineering · SIEM architecture · Incident response
 
 **When an alert doesn’t fire, I find out why.** I trace the event from the source to the rule, build parsers for unsupported logs and test detections with red teams in IBM QRadar and Microsoft Sentinel.
 
-As a Senior Security Engineer at Obrela, I lead incident response with customers and mentor SOC analysts. My background in network security helps me check what an endpoint reports against what crossed the network.
+I lead incident response with customers and mentor SOC analysts. My background in network security helps me compare endpoint activity with what I see in network logs.
 
 ## SOC Atlas · Multi-SIEM detection assurance
 
